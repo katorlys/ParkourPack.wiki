@@ -1,6 +1,6 @@
 There are currently 2 general blocks, 9 positive effect blocks and 5 negative effect blocks.  
 
-For the <img src="https://cdn.jsdelivr.net/gh/katorly/Gallery001/minecraft/effect/saturation.png" width="14"> Saturation effect, you may want to have a look at [Configuration#alwaysfull](https://github.com/katorlys/ParkourPack/wiki/Configuration#alwaysfull) instead.  
+For the <img src="https://cdn.jsdelivr.net/gh/katorly/Gallery001/minecraft/effect/saturation.png" width="14"> Saturation effect, you may want to have a look at [Configuration#player](https://github.com/katorlys/ParkourPack/wiki/Configuration#player) instead.  
 
 ## How to use
 Consisted of a concrete/concrete powder and an ore under it, effect blocks only work when a player stands on it.  
